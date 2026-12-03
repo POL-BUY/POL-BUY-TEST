@@ -106,11 +106,10 @@ async function sendEmail(templateId, params) {
 
 const products = [
   // ==================== NIKE ====================
-
   {
     id: "nike-aroswft",
     brand: "Nike",
-    name: "AEROSWIFT — Pantalon de survêtement",
+    name: "AROSWFT — Pantalon de survêtement",
     price: 6.45,
     color: "Noir",
     images: [
@@ -152,8 +151,6 @@ const products = [
     ],
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
   },
-
-  // NOUVEAU PRODUIT : NIKE PHENOM ELITE
   {
     id: "nike-phenom-elite",
     brand: "Nike",
@@ -204,7 +201,7 @@ const products = [
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
   },
 
-  // ==================== HAUT NIKE TECH FLEECE ====================
+  // ==================== NIKE TECH FLEECE - HAUT ====================
   {
     id: "nike-tech-haut",
     brand: "Nike",
@@ -237,7 +234,7 @@ const products = [
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
   },
 
-  // ==================== HAUT ZIP NIKE RUNNING DIVISION ====================
+  // ==================== NIKE RUNNING DIVISION - HAUT ZIP ====================
   {
     id: "nike-zip",
     brand: "Nike",
@@ -358,6 +355,54 @@ const products = [
       }
     ],
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
+  },
+
+  // ==================== NIKE MIND 001 SLIDE ====================
+  {
+    id: "nike-mind-001-slide",
+    brand: "Nike",
+    name: "Nike Mind 001 Slide Black Chrome",
+    price: 7.93,
+    color: "Black Chrome",
+    images: [
+      "https://hypestore.fr/cdn/shop/files/Mind_001_-_Balck_Slide_10.png?v=1795080506&width=1280",
+      "https://hypestore.fr/cdn/shop/files/q-NK-HQ4307-001_2.jpg?v=1794842732&width=640",
+      "https://hypestore.fr/cdn/shop/files/q-NK-HQ4307-001_0.jpg?v=1794842731&width=640"
+    ],
+    sizes: [
+      "34","34.5","35","35.5","36","36.5","37","37.5",
+      "38","38.5","39","39.5","40","40.5","41","41.5",
+      "42","42.5","43","43.5","44","44.5","45"
+    ]
+  },
+
+  // ==================== NIKE PRO CAGOULE ====================
+  {
+    id: "nike-pro-cagoule",
+    brand: "Nike",
+    name: "Nike Pro Cagoule",
+    price: 2.54,
+    color: "Noir",
+    images: [
+      "https://i.ebayimg.com/images/g/r7MAAeSwsD9qJppR/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/0wYAAeSwmFJqJpqW/s-l1600.webp"
+    ],
+    sizes: ["S/M","L/XL"]
+  },
+
+  // ==================== GANTS NIKE ====================
+  {
+    id: "nike-gants",
+    brand: "Nike",
+    name: "Gants Nike",
+    price: 2.54,
+    color: "Noir",
+    images: [
+      "https://images.snowleader.com/cdn-cgi/image/f=auto,fit=scale-down,q=85/https://images.snowleader.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/N/K/NKAC00026_01_202607140437.jpg",
+      "https://images.snowleader.com/cdn-cgi/image/f=auto,fit=scale-down,q=85/https://images.snowleader.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/N/K/NKAC00026_02_202607140437.jpg",
+      "https://images.snowleader.com/cdn-cgi/image/f=auto,fit=scale-down,q=85/https://images.snowleader.com/media/catalog/product/cache/1/image/0dc2d03fe217f8c83829496872af24a0/N/K/NKAC00026_03_202607140437.jpg"
+    ],
+    sizes: ["S","M","L","XL"]
   },
 
   // ==================== PUMA ====================
@@ -491,6 +536,31 @@ const products = [
       }
     ],
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
+  },
+  {
+    id: "stone-island-bonnet",
+    brand: "Stone Island",
+    name: "Bonnet Stone Island",
+    price: 1.24,
+    color: "Noir",
+    images: [
+      "https://i.ebayimg.com/images/g/cxMAAeSwR8xrDCGt/s-l1600.webp"
+    ],
+    sizes: ["Taille unique"]
+  },
+  {
+    id: "louis-vuitton-bonnet",
+    brand: "Louis Vuitton",
+    name: "Bonnet Louis Vuitton",
+    price: 4.83,
+    color: "Multicolore",
+    images: [
+      "https://i.ebayimg.com/images/g/B6sAAeSwm7trCJ3V/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/2ZEAAeSwHC1rCJg5/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/AXsAAeSwy6ZrCJgp/s-l1600.webp",
+      "https://i.ebayimg.com/images/g/CUMAAeSw6eRrCJgp/s-l1600.webp"
+    ],
+    sizes: ["Taille unique"]
   },
 
   // ==================== UNDER ARMOUR ====================
