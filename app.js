@@ -231,13 +231,12 @@ const products = [
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
   },
 
-  // ==================== VESTE BRESIL / MAROC ====================
+  // ==================== VESTE BRESIL ====================
   {
-    id: "veste-bresil-maroc",
+    id: "veste-bresil",
     brand: "Nike",
-    name: "Veste Brésil / Maroc",
+    name: "Veste Brésil",
     variants: [
-      // ===== COULEURS BRESIL =====
       {
         color: "Noir",
         price: 8.45,
@@ -265,9 +264,17 @@ const products = [
         images: [
           "https://maillotland.com/cdn/shop/files/5D7DC9F8-EAEE-41ED-B5F2-ACF023339549.jpg?v=1788030700"
         ]
-      },
+      }
+    ],
+    sizes: ["XS","S","M","L","XL","XXL","XXXL"]
+  },
 
-      // ===== MAROC =====
+  // ==================== PUMA ====================
+  {
+    id: "puma-veste-maroc",
+    brand: "Puma",
+    name: "Veste Maroc",
+    variants: [
       {
         color: "Noir",
         price: 8.45,
@@ -296,6 +303,20 @@ const products = [
           "https://maillotland.com/cdn/shop/files/Vestesportivementhesurparquetenbois.png?v=1794088214&width=1200"
         ]
       }
+    ],
+    sizes: ["XS","S","M","L","XL","XXL","XXXL"]
+  },
+
+  // ==================== MONCLER ====================
+  {
+    id: "moncler-doudoune-sans-manches",
+    brand: "Moncler",
+    name: "Doudoune Moncler sans manches",
+    price: 8.93,
+    color: "Noir",
+    images: [
+      "https://moncler-cdn.thron.com/api/v1/content-delivery/shares/dpx6uv/contents/L29541A00039597Z8999_F/image/doudoune-sans-manches-a-capuche-ania-fille-noir-moncler-0.jpg?w=1800&q_auto=highest",
+      "https://moncler-cdn.thron.com/api/v1/content-delivery/shares/dpx6uv/contents/L29541A00039597Z8999_2/image/doudoune-sans-manches-a-capuche-ania-fille-noir-moncler-2.jpg?w=1800&q_auto=highest"
     ],
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
   },
@@ -362,7 +383,7 @@ const products = [
         price: 4.59,
         images: [
           "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e85a6559-8860-4ecd-b36b-2feb2867a0a5/PSG+M+NK+TCH+FLC+FZ+WR+HOODIE.png",
-          "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e0049d68-4f6e-4a6e-b91e-dae994433f78/PSG+M+NK+TCH+FLC+FZ+WR+HOODIE.png"
+          "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco,u_9ddf04c7-4f6e-4a6e-b91e-dae994433f78/PSG+M+NK+TCH+FLC+FZ+WR+HOODIE.png"
         ]
       }
     ],
