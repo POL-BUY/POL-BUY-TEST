@@ -553,7 +553,7 @@ const products = [
     brand: "Louis Vuitton",
     name: "Bonnet Louis Vuitton",
     price: 4.83,
-    color: "Multicolore",
+    color: "Gris",
     images: [
       "https://i.ebayimg.com/images/g/B6sAAeSwm7trCJ3V/s-l1600.webp",
       "https://i.ebayimg.com/images/g/2ZEAAeSwHC1rCJg5/s-l1600.webp",
