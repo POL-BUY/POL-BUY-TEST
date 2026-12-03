@@ -237,9 +237,8 @@ const products = [
     brand: "Nike",
     name: "Veste Brésil / Maroc",
     variants: [
-      // BRESIL
+      // ===== COULEURS BRESIL =====
       {
-        style: "Brésil",
         color: "Noir",
         price: 8.45,
         images: [
@@ -247,7 +246,6 @@ const products = [
         ]
       },
       {
-        style: "Brésil",
         color: "Rose",
         price: 8.45,
         images: [
@@ -255,7 +253,6 @@ const products = [
         ]
       },
       {
-        style: "Brésil",
         color: "Beige",
         price: 8.45,
         images: [
@@ -263,7 +260,6 @@ const products = [
         ]
       },
       {
-        style: "Brésil",
         color: "Vert",
         price: 8.45,
         images: [
@@ -271,9 +267,8 @@ const products = [
         ]
       },
 
-      // MAROC
+      // ===== MAROC =====
       {
-        style: "Maroc",
         color: "Noir",
         price: 8.45,
         images: [
@@ -281,7 +276,6 @@ const products = [
         ]
       },
       {
-        style: "Maroc",
         color: "Blanc",
         price: 8.45,
         images: [
@@ -289,7 +283,6 @@ const products = [
         ]
       },
       {
-        style: "Maroc",
         color: "Rose",
         price: 8.45,
         images: [
@@ -297,7 +290,6 @@ const products = [
         ]
       },
       {
-        style: "Maroc",
         color: "Vert",
         price: 8.45,
         images: [
@@ -528,6 +520,7 @@ const products = [
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
   }
 ];
+
 
 /* BOUTIQUE */
 
