@@ -229,8 +229,6 @@ const products = [
     ],
     sizes: ["XS","S","M","L","XL","XXL","XXXL"]
   },
-
-
 {
   id: "veste-bresil-maroc",
   brand: "Nike",
@@ -275,7 +273,6 @@ const products = [
 
   sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"]
 },
-
   // ==================== NIKE TECH FLEECE ====================
   {
     id: "nike-tech-ensemble",
