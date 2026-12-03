@@ -237,26 +237,43 @@ const products = [
   name: "Veste Brésil / Maroc",
   price: 8.45,
 
-  styles: ["Brésil", "Maroc"],
-
-  colors: ["Noir", "Blanc", "Rose", "Vert", "Beige"],
-
-  styleImages: {
+  styles: {
     "Brésil": {
-      "Noir": "https://maillotland.com/cdn/shop/files/WhatsApp_Image_2026-08-29_at_21.54.05.jpg?v=1788034462",
-      "Rose": "https://maillotland.com/cdn/shop/files/IMG-5587.jpg?v=1789297833",
-      "Beige": "https://maillotland.com/cdn/shop/files/Veste_Br_sil_Beige.jpg?v=1788034586",
-      "Vert": "https://maillotland.com/cdn/shop/files/5D7DC9F8-EAEE-41ED-B5F2-ACF023339549.jpg?v=1788030700"
+      colors: {
+        "Noir": [
+          "https://maillotland.com/cdn/shop/files/WhatsApp_Image_2026-08-29_at_21.54.05.jpg?v=1788034462"
+        ],
+        "Rose": [
+          "https://maillotland.com/cdn/shop/files/IMG-5587.jpg?v=1789297833"
+        ],
+        "Beige": [
+          "https://maillotland.com/cdn/shop/files/Veste_Br_sil_Beige.jpg?v=1788034586"
+        ],
+        "Vert": [
+          "https://maillotland.com/cdn/shop/files/5D7DC9F8-EAEE-41ED-B5F2-ACF023339549.jpg?v=1788030700"
+        ]
+      }
     },
+
     "Maroc": {
-      "Noir": "https://maillotland.com/cdn/shop/files/Vestenoireauxlogosmarocains.png?v=1794088257&width=1200",
-      "Blanc": "https://xclusivejerseys.com/cdn/shop/files/White_Morocco_hooded_windbreaker_showcase.png?v=1794846451&width=800",
-      "Rose": "https://maillotland.com/cdn/shop/files/Veste_rose_aux_logos_sportifs_ontv.png?v=1794088662&width=1200",
-      "Vert": "https://maillotland.com/cdn/shop/files/Vestesportivementhesurparquetenbois.png?v=1794088214&width=1200"
+      colors: {
+        "Noir": [
+          "https://maillotland.com/cdn/shop/files/Vestenoireauxlogosmarocains.png?v=1794088257&width=1200"
+        ],
+        "Blanc": [
+          "https://xclusivejerseys.com/cdn/shop/files/White_Morocco_hooded_windbreaker_showcase.png?v=1794846451&width=800"
+        ],
+        "Rose": [
+          "https://maillotland.com/cdn/shop/files/Veste_rose_aux_logos_sportifs_ontv.png?v=1794088662&width=1200"
+        ],
+        "Vert": [
+          "https://maillotland.com/cdn/shop/files/Vestesportivementhesurparquetenbois.png?v=1794088214&width=1200"
+        ]
+      }
     }
   },
 
-  sizes: ["XS","S","M","L","XL","XXL","XXXL"]
+  sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"]
 },
 
   // ==================== NIKE TECH FLEECE ====================
